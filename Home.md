@@ -1,6 +1,6 @@
 Добро пожаловать! (или нет)
 
-Наш источник знания и силы: https://postgrespro.ru/docs/postgresql/17/index
+Наш источник знания и силы: https://postgrespro.ru/docs/postgresql/18/index
 
 Содержание:
 1. [Лабораторные работы](Лабораторные-работы)
